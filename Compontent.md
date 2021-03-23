@@ -52,7 +52,7 @@
             <span class="tooltiptext">Tooltip text</span>
         </div>`
 
-## 7. Tooltip
+## 7. Custom Select
 `<div class="custom-select" style="width:100%;">
             <input type="hidden" onchange="Test(this.value)"/>
             <select>
