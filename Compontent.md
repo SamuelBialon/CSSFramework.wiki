@@ -52,4 +52,21 @@
             <span class="tooltiptext">Tooltip text</span>
         </div>`
 
-
+## 7. Tooltip
+`<div class="custom-select" style="width:100%;">
+            <input type="hidden" onchange="Test(this.value)"/>
+            <select>
+                <option value="0">Select color:</option>
+                <option value="1">Red</option>
+                <option value="2">Blue</option>
+                <option value="3">Cyan</option>
+                <option value="4">Orange</option>
+                <option value="5">Purple</option>
+                <option value="6">Black</option>
+                <option value="7">White</option>
+                <option value="8">Yellow</option>
+                <option value="9">Green</option>
+                <option value="10">light blue</option>
+                <option value="11">light green</option>
+            </select>
+        </div>`
